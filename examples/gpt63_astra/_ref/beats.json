@@ -1,0 +1,747 @@
+{
+  "source": "audio_raw.m4a",
+  "bpm": 120.0,
+  "fps": 30,
+  "duration": 30.0,
+  "frames": 900,
+  "beatSec": 0.5,
+  "barSec": 2.0,
+  "trimStart": 0.0,
+  "offsetSec": 0.0,
+  "dropBar": 8,
+  "dropTime": 16.0,
+  "dropFrame": 480,
+  "acts": {
+    "k01": [
+      0.0,
+      2.0
+    ],
+    "k02": [
+      2.0,
+      6.0
+    ],
+    "k02HeroStart": 4.5,
+    "k03": [
+      6.0,
+      8.0
+    ],
+    "k04": [
+      8.0,
+      10.0
+    ],
+    "k05": [
+      10.0,
+      12.0
+    ],
+    "k06": [
+      12.0,
+      14.0
+    ],
+    "k07": [
+      14.0,
+      16.0
+    ],
+    "k08": [
+      16.0,
+      18.0
+    ],
+    "k09": [
+      18.0,
+      20.0
+    ],
+    "k10": [
+      20.0,
+      22.0
+    ],
+    "k11": [
+      22.0,
+      24.0
+    ],
+    "k12": [
+      24.0,
+      26.0
+    ],
+    "k13": [
+      26.0,
+      30.0
+    ]
+  },
+  "flashOpenFrames": [
+    15,
+    15,
+    8,
+    7,
+    8,
+    7,
+    8,
+    7
+  ],
+  "flashClimaxFrames": [
+    15,
+    15,
+    15,
+    15
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "bar": 0,
+      "beatInBar": 0,
+      "time": 0.0,
+      "frame": 0,
+      "strength": 59.5,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.112
+    },
+    {
+      "index": 1,
+      "bar": 0,
+      "beatInBar": 1,
+      "time": 0.5,
+      "frame": 15,
+      "strength": 288.1,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.541
+    },
+    {
+      "index": 2,
+      "bar": 0,
+      "beatInBar": 2,
+      "time": 1.0,
+      "frame": 30,
+      "strength": 245.4,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.461
+    },
+    {
+      "index": 3,
+      "bar": 0,
+      "beatInBar": 3,
+      "time": 1.5,
+      "frame": 45,
+      "strength": 322.4,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.605
+    },
+    {
+      "index": 4,
+      "bar": 1,
+      "beatInBar": 0,
+      "time": 2.0,
+      "frame": 60,
+      "strength": 233.8,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.439
+    },
+    {
+      "index": 5,
+      "bar": 1,
+      "beatInBar": 1,
+      "time": 2.5,
+      "frame": 75,
+      "strength": 309.6,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.581
+    },
+    {
+      "index": 6,
+      "bar": 1,
+      "beatInBar": 2,
+      "time": 3.0,
+      "frame": 90,
+      "strength": 247.5,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.465
+    },
+    {
+      "index": 7,
+      "bar": 1,
+      "beatInBar": 3,
+      "time": 3.5,
+      "frame": 105,
+      "strength": 313.3,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.588
+    },
+    {
+      "index": 8,
+      "bar": 2,
+      "beatInBar": 0,
+      "time": 4.0,
+      "frame": 120,
+      "strength": 262.9,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.494
+    },
+    {
+      "index": 9,
+      "bar": 2,
+      "beatInBar": 1,
+      "time": 4.5,
+      "frame": 135,
+      "strength": 372.4,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.699
+    },
+    {
+      "index": 10,
+      "bar": 2,
+      "beatInBar": 2,
+      "time": 5.0,
+      "frame": 150,
+      "strength": 277.6,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.521
+    },
+    {
+      "index": 11,
+      "bar": 2,
+      "beatInBar": 3,
+      "time": 5.5,
+      "frame": 165,
+      "strength": 318.8,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.599
+    },
+    {
+      "index": 12,
+      "bar": 3,
+      "beatInBar": 0,
+      "time": 6.0,
+      "frame": 180,
+      "strength": 253.2,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.475
+    },
+    {
+      "index": 13,
+      "bar": 3,
+      "beatInBar": 1,
+      "time": 6.5,
+      "frame": 195,
+      "strength": 305.3,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.573
+    },
+    {
+      "index": 14,
+      "bar": 3,
+      "beatInBar": 2,
+      "time": 7.0,
+      "frame": 210,
+      "strength": 255.5,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.48
+    },
+    {
+      "index": 15,
+      "bar": 3,
+      "beatInBar": 3,
+      "time": 7.5,
+      "frame": 225,
+      "strength": 312.2,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.586
+    },
+    {
+      "index": 16,
+      "bar": 4,
+      "beatInBar": 0,
+      "time": 8.0,
+      "frame": 240,
+      "strength": 235.6,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.442
+    },
+    {
+      "index": 17,
+      "bar": 4,
+      "beatInBar": 1,
+      "time": 8.5,
+      "frame": 255,
+      "strength": 296.7,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.557
+    },
+    {
+      "index": 18,
+      "bar": 4,
+      "beatInBar": 2,
+      "time": 9.0,
+      "frame": 270,
+      "strength": 249.7,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.469
+    },
+    {
+      "index": 19,
+      "bar": 4,
+      "beatInBar": 3,
+      "time": 9.5,
+      "frame": 285,
+      "strength": 322.8,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.606
+    },
+    {
+      "index": 20,
+      "bar": 5,
+      "beatInBar": 0,
+      "time": 10.0,
+      "frame": 300,
+      "strength": 231.3,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.434
+    },
+    {
+      "index": 21,
+      "bar": 5,
+      "beatInBar": 1,
+      "time": 10.5,
+      "frame": 315,
+      "strength": 316.4,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.594
+    },
+    {
+      "index": 22,
+      "bar": 5,
+      "beatInBar": 2,
+      "time": 11.0,
+      "frame": 330,
+      "strength": 248.6,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.467
+    },
+    {
+      "index": 23,
+      "bar": 5,
+      "beatInBar": 3,
+      "time": 11.5,
+      "frame": 345,
+      "strength": 305.3,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.573
+    },
+    {
+      "index": 24,
+      "bar": 6,
+      "beatInBar": 0,
+      "time": 12.0,
+      "frame": 360,
+      "strength": 245.7,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.461
+    },
+    {
+      "index": 25,
+      "bar": 6,
+      "beatInBar": 1,
+      "time": 12.5,
+      "frame": 375,
+      "strength": 303.4,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.57
+    },
+    {
+      "index": 26,
+      "bar": 6,
+      "beatInBar": 2,
+      "time": 13.0,
+      "frame": 390,
+      "strength": 272.8,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.512
+    },
+    {
+      "index": 27,
+      "bar": 6,
+      "beatInBar": 3,
+      "time": 13.5,
+      "frame": 405,
+      "strength": 317.9,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.597
+    },
+    {
+      "index": 28,
+      "bar": 7,
+      "beatInBar": 0,
+      "time": 14.0,
+      "frame": 420,
+      "strength": 362.9,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.681
+    },
+    {
+      "index": 29,
+      "bar": 7,
+      "beatInBar": 1,
+      "time": 14.5,
+      "frame": 435,
+      "strength": 304.1,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.571
+    },
+    {
+      "index": 30,
+      "bar": 7,
+      "beatInBar": 2,
+      "time": 15.0,
+      "frame": 450,
+      "strength": 251.1,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.471
+    },
+    {
+      "index": 31,
+      "bar": 7,
+      "beatInBar": 3,
+      "time": 15.5,
+      "frame": 465,
+      "strength": 247.6,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.465
+    },
+    {
+      "index": 32,
+      "bar": 8,
+      "beatInBar": 0,
+      "time": 16.0,
+      "frame": 480,
+      "strength": 428.5,
+      "isDownbeat": true,
+      "isDrop": true,
+      "normStrength": 0.805
+    },
+    {
+      "index": 33,
+      "bar": 8,
+      "beatInBar": 1,
+      "time": 16.5,
+      "frame": 495,
+      "strength": 424.4,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.797
+    },
+    {
+      "index": 34,
+      "bar": 8,
+      "beatInBar": 2,
+      "time": 17.0,
+      "frame": 510,
+      "strength": 338.5,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.636
+    },
+    {
+      "index": 35,
+      "bar": 8,
+      "beatInBar": 3,
+      "time": 17.5,
+      "frame": 525,
+      "strength": 532.6,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 1.0
+    },
+    {
+      "index": 36,
+      "bar": 9,
+      "beatInBar": 0,
+      "time": 18.0,
+      "frame": 540,
+      "strength": 318.3,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.598
+    },
+    {
+      "index": 37,
+      "bar": 9,
+      "beatInBar": 1,
+      "time": 18.5,
+      "frame": 555,
+      "strength": 483.0,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.907
+    },
+    {
+      "index": 38,
+      "bar": 9,
+      "beatInBar": 2,
+      "time": 19.0,
+      "frame": 570,
+      "strength": 328.7,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.617
+    },
+    {
+      "index": 39,
+      "bar": 9,
+      "beatInBar": 3,
+      "time": 19.5,
+      "frame": 585,
+      "strength": 492.6,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.925
+    },
+    {
+      "index": 40,
+      "bar": 10,
+      "beatInBar": 0,
+      "time": 20.0,
+      "frame": 600,
+      "strength": 327.1,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.614
+    },
+    {
+      "index": 41,
+      "bar": 10,
+      "beatInBar": 1,
+      "time": 20.5,
+      "frame": 615,
+      "strength": 491.3,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.922
+    },
+    {
+      "index": 42,
+      "bar": 10,
+      "beatInBar": 2,
+      "time": 21.0,
+      "frame": 630,
+      "strength": 359.3,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.675
+    },
+    {
+      "index": 43,
+      "bar": 10,
+      "beatInBar": 3,
+      "time": 21.5,
+      "frame": 645,
+      "strength": 513.2,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.964
+    },
+    {
+      "index": 44,
+      "bar": 11,
+      "beatInBar": 0,
+      "time": 22.0,
+      "frame": 660,
+      "strength": 343.6,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.645
+    },
+    {
+      "index": 45,
+      "bar": 11,
+      "beatInBar": 1,
+      "time": 22.5,
+      "frame": 675,
+      "strength": 480.9,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.903
+    },
+    {
+      "index": 46,
+      "bar": 11,
+      "beatInBar": 2,
+      "time": 23.0,
+      "frame": 690,
+      "strength": 346.2,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.65
+    },
+    {
+      "index": 47,
+      "bar": 11,
+      "beatInBar": 3,
+      "time": 23.5,
+      "frame": 705,
+      "strength": 494.3,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.928
+    },
+    {
+      "index": 48,
+      "bar": 12,
+      "beatInBar": 0,
+      "time": 24.0,
+      "frame": 720,
+      "strength": 321.7,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.604
+    },
+    {
+      "index": 49,
+      "bar": 12,
+      "beatInBar": 1,
+      "time": 24.5,
+      "frame": 735,
+      "strength": 451.1,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.847
+    },
+    {
+      "index": 50,
+      "bar": 12,
+      "beatInBar": 2,
+      "time": 25.0,
+      "frame": 750,
+      "strength": 335.1,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.629
+    },
+    {
+      "index": 51,
+      "bar": 12,
+      "beatInBar": 3,
+      "time": 25.5,
+      "frame": 765,
+      "strength": 507.5,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.953
+    },
+    {
+      "index": 52,
+      "bar": 13,
+      "beatInBar": 0,
+      "time": 26.0,
+      "frame": 780,
+      "strength": 316.1,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.594
+    },
+    {
+      "index": 53,
+      "bar": 13,
+      "beatInBar": 1,
+      "time": 26.5,
+      "frame": 795,
+      "strength": 99.6,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.187
+    },
+    {
+      "index": 54,
+      "bar": 13,
+      "beatInBar": 2,
+      "time": 27.0,
+      "frame": 810,
+      "strength": 102.2,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.192
+    },
+    {
+      "index": 55,
+      "bar": 13,
+      "beatInBar": 3,
+      "time": 27.5,
+      "frame": 825,
+      "strength": 43.1,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.081
+    },
+    {
+      "index": 56,
+      "bar": 14,
+      "beatInBar": 0,
+      "time": 28.0,
+      "frame": 840,
+      "strength": 142.3,
+      "isDownbeat": true,
+      "isDrop": false,
+      "normStrength": 0.267
+    },
+    {
+      "index": 57,
+      "bar": 14,
+      "beatInBar": 1,
+      "time": 28.5,
+      "frame": 855,
+      "strength": 61.6,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.116
+    },
+    {
+      "index": 58,
+      "bar": 14,
+      "beatInBar": 2,
+      "time": 29.0,
+      "frame": 870,
+      "strength": 56.5,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.106
+    },
+    {
+      "index": 59,
+      "bar": 14,
+      "beatInBar": 3,
+      "time": 29.5,
+      "frame": 885,
+      "strength": 17.0,
+      "isDownbeat": false,
+      "isDrop": false,
+      "normStrength": 0.032
+    }
+  ]
+}

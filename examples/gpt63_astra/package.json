@@ -1,0 +1,16 @@
+{
+  "name": "tech-promo-film-project",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tech Promo Film (Keynote 6.0) — 零抖动高密度瑞士工业极简 + 任意音频/MP4 精准卡点引擎",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.8",
+    "@fontsource/noto-sans-sc": "5.2.10",
+    "@fontsource/noto-serif-sc": "5.2.9",
+    "gsap": "3.14.2"
+  },
+  "devDependencies": {
+    "puppeteer-core": "24.37.5"
+  }
+}

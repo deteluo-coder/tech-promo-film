@@ -1,0 +1,18 @@
+{
+  "fps": 30,
+  "frames": 900,
+  "duration": 30.0,
+  "bpm": 120.0,
+  "dropTime": 16.0,
+  "engine": "keynote-v6",
+  "encode": {
+    "video": "h264 high yuv420p bt709 tv 30fps crf16 preset slow",
+    "audio": "aac 44.1kHz stereo 256k"
+  },
+  "sequenceRanges": [
+    [
+      420,
+      479
+    ]
+  ]
+}

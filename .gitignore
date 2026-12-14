@@ -1,0 +1,22 @@
+# 依赖与构建缓存
+**/node_modules/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 逐帧渲染中间产物与抽帧缓存
+**/render/frames/
+**/render/chk/
+render/frames/
+render/chk/
+.qa_tmp/
+.reseq_tmp/
+.ref_tmp/
+.ref_tmp2/
+
+# 本地私有音频/防误传目录
+*_backup/
+uploaded_media*
+*.tmp
